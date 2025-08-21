@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.absolute {
+    position: absolute;
+    /* left: 1472px; */
+}
+.absolutebtn{
+    position: absolute;
+    /* left: 1496px; */
+}
